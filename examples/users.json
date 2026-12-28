@@ -1,0 +1,8 @@
+{
+  "name": "Orchard",
+  "users": [
+    {"name": "Ada", "role": "admin"},
+    {"name": "Ben", "role": "reader"},
+    {"name": "Cleo", "role": "admin"}
+  ]
+}

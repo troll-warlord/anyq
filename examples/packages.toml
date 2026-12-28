@@ -1,0 +1,7 @@
+[package]
+name = "orchard"
+version = "1.0.0"
+
+[dependencies]
+serde = "1.0"
+anyhow = "1.0"

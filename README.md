@@ -136,6 +136,8 @@ anyq validate [flags] --schema <schema.json> <file>
 
 ## More Examples
 
+[Try the sample files](examples/README.md) to query, compare, and validate data without preparing your own inputs.
+
 ### Direct jq expressions (no AI needed)
 
 If you already know jq, you can use `anyq` as a drop-in replacement for `jq`, `yq`, and `tomlq` — just point it at any file format:

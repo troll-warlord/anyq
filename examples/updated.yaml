@@ -1,0 +1,6 @@
+service:
+  name: orchard
+  replicas: 3
+  logging:
+    level: debug
+    format: json

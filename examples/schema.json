@@ -1,0 +1,18 @@
+{
+  "type": "object",
+  "required": ["name", "users"],
+  "properties": {
+    "name": {"type": "string"},
+    "users": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "role"],
+        "properties": {
+          "name": {"type": "string"},
+          "role": {"enum": ["admin", "reader"]}
+        }
+      }
+    }
+  }
+}
